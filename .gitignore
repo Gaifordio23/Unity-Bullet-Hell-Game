@@ -1,0 +1,9 @@
+[Ll]ibrary/
+[Tt]emp/
+[Obj]/
+[Bb]uild/
+[Builds]/
+[Logs]/
+[MemoryCaptures]/
+PackageCache/
+*.meta
